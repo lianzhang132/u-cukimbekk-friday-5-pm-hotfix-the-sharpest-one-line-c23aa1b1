@@ -1,0 +1,5 @@
+# Node / editor artefacts — the entry ships only its own source.
+node_modules/
+.DS_Store
+*.log
+/output/
